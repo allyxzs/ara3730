@@ -1,0 +1,10 @@
+name: ara3730
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Sun & Daylight Cycle Planner — plans cycles over daylight cycles from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync) (ARA 3730, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3730:
+    main: src/main.cr
