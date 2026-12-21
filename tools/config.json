@@ -1,0 +1,33 @@
+{
+ "n": 3730,
+ "name": "Sun & Daylight Cycle Planner",
+ "function": "plans cycles over daylight cycles from your own span and cycle length: full cycles, total with buffer, end day-of-year and weeks (no live calendar sync)",
+ "palette": "#fb923c",
+ "layout": "split",
+ "port": 37300,
+ "defaults": [
+  365.0,
+  30.0,
+  3.0,
+  15.0
+ ],
+ "result": [
+  12.17,
+  368.0,
+  383.0,
+  52.57
+ ],
+ "inputs": [
+  "Span (days, your number)",
+  "Cycle length (days)",
+  "Buffer (days)",
+  "Start day-of-year (1-366)"
+ ],
+ "outputs": [
+  "Full cycles in span",
+  "Total with buffer (days)",
+  "End day-of-year (count)",
+  "Total weeks"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><circle cx=\"60\" cy=\"60\" r=\"24\" fill=\"#fb923c\"/><path d=\"M60 10 V26 M60 94 V110 M10 60 H26 M94 60 H110 M24 24 L36 36 M84 84 L96 96 M96 24 L84 36 M36 84 L24 96\" stroke=\"#fb923c\" stroke-width=\"8\" stroke-linecap=\"round\"/></svg>"
+}
